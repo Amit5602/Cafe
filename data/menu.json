@@ -1,0 +1,12 @@
+{
+    "c1": {
+        "name": "Coffee",
+        "category": "Drink",
+        "price": 50.0
+    },
+    "c2": {
+        "name": "Coffee",
+        "category": "Drink",
+        "price": 50.0
+    }
+}
